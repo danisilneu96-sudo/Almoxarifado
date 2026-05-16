@@ -1,0 +1,13 @@
+Watching for file changes with StatReloader
+E:\almoxarifado-fabrica\backend\core\urls.py changed, reloading.
+Watching for file changes with StatReloader
+[10/May/2026 11:49:02] "GET / HTTP/1.1" 200 130
+[10/May/2026 11:49:02] "GET / HTTP/1.1" 200 136
+[10/May/2026 11:50:54] "OPTIONS /api/login/ HTTP/1.1" 200 0
+Bad Request: /api/login/
+[10/May/2026 11:50:55] "POST /api/login/ HTTP/1.1" 400 79
+[10/May/2026 11:51:03] "POST /api/login/ HTTP/1.1" 200 52
+[10/May/2026 11:51:03] "OPTIONS /api/produtos/ HTTP/1.1" 200 0
+[10/May/2026 11:51:03] "OPTIONS /api/movimentacoes/ HTTP/1.1" 200 0
+[10/May/2026 11:51:03] "GET /api/produtos/ HTTP/1.1" 200 252
+[10/May/2026 11:51:03] "GET /api/movimentacoes/ HTTP/1.1" 200 298
