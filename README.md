@@ -77,3 +77,40 @@ cd E:\almoxarifado-fabrica\frontend
 npm install
 npm start
 ```
+
+## Colocar online no Render
+
+O projeto ja tem um arquivo `render.yaml` pronto para criar:
+
+- `almoxarifado-api`: backend Django.
+- `almoxarifado-fabrica`: frontend React.
+- `almoxarifado-db`: banco PostgreSQL.
+
+Passos:
+
+1. Crie uma conta em https://render.com/.
+2. Suba este projeto para um repositorio no GitHub.
+3. No Render, abra **Blueprints** e clique em **New Blueprint Instance**.
+4. Conecte o repositorio deste projeto.
+5. Confirme a criacao dos servicos.
+6. Aguarde o deploy terminar.
+
+URLs esperadas:
+
+```text
+Frontend: https://almoxarifado-fabrica.onrender.com
+Backend:  https://almoxarifado-api.onrender.com
+```
+
+Se o Render gerar URLs diferentes, ajuste:
+
+- No frontend, variavel `REACT_APP_API_URL` com a URL do backend terminando em `/api`.
+- No backend, variavel `CSRF_TRUSTED_ORIGINS` com a URL do frontend.
+
+Depois que o backend estiver online, crie o usuario administrador no Shell do Render:
+
+```bash
+python manage.py createsuperuser
+```
+
+Para usar um dominio proprio, adicione o dominio no servico do frontend e coloque esse dominio nas variaveis `CSRF_TRUSTED_ORIGINS` e `CORS_ALLOWED_ORIGINS` do backend.
